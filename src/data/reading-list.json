@@ -57,28 +57,6 @@
     "group": "Working with/talking to policymakers"
   },
   {
-    "title": "Global Call for AI Red Lines",
-    "url": "https://red-lines.ai/",
-    "description": "Campaign for promoting international AI governance. The FAQ is useful for info on progress that's been made thus far and what still needs to happen in AI international governance.",
-    "authors": [
-      {
-        "name": "CeSIA",
-        "url": "https://cesia.org/en/"
-      },
-      {
-        "name": "The Future Society",
-        "url": "https://thefuturesociety.org/"
-      },
-      {
-        "name": "CHAI",
-        "url": "https://humancompatible.ai/"
-      }
-    ],
-    "date": "2025-09-22",
-    "continuous": false,
-    "group": "Working with/talking to policymakers"
-  },
-  {
     "title": "AI 2040",
     "url": "https://ai-2040.com/",
     "description": "Useful for thinking about how policy decisions fit into long-term future of AI development, although many of the proposals are likely too politically infeasible to aim for in practice.",

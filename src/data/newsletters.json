@@ -27,7 +27,8 @@
         "name": "The AI Policy Institute",
         "url": "https://theaipi.org"
       }
-    ]
+    ],
+    "priority": true
   },
   {
     "title": "AI StopWatch",
@@ -36,16 +37,6 @@
       {
         "name": "Machine Intelligence Research Institute",
         "url": "https://intelligence.org/"
-      }
-    ]
-  },
-  {
-    "title": "AI Safety in China",
-    "url": "https://aisafetychina.substack.com/",
-    "authors": [
-      {
-        "name": "Concordia AI",
-        "url": "https://concordia-ai.com/"
       }
     ]
   }
