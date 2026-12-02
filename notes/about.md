@@ -5,11 +5,11 @@ This project is managed by [Kai Steel](https://clickyquack.github.io/). Reach ou
 # Contribute
 
 If you want to contribute, you can:
-- Reach out at kaisteel06@gmail.com
-- Schedule a call with Kai (contact me asking for my Calendly link and I'll send it to you, or you can send your own)
-- Join the Slack group (contact me asking for an invite and I'll send you one)
-- Open issues or pull requests with suggestions or fixes on the GitHub repository: https://github.com/clickyquack/political-will-ai
-- View and/or leave comments on Kai's public Google Doc for AI safety political strategy notes and drafts: https://docs.google.com/document/d/16KIFB0XEMKklSUtpiaJM1w-eLUkneAslJZkuPvWBmjU/edit?tab=t.50j5snftd719, or share your own.
+- Email Kai at kaisteel06@gmail.com.
+- Schedule a call with Kai (contact me asking for my Calendly link and I'll send it to you, or you can send your own).
+- Join the Slack group (contact me asking for an invite and I'll send you one).
+- Open issues or pull requests with suggestions or fixes on the website's [GitHub repository](https://github.com/clickyquack/political-will-ai).
+- View and/or comment on Kai's public [Google Doc](https://docs.google.com/document/d/16KIFB0XEMKklSUtpiaJM1w-eLUkneAslJZkuPvWBmjU/edit?tab=t.50j5snftd719) for AI safety political strategy notes and drafts, or share your own.
 
 For contributions, we are seeking:
 - Additional work, blog posts, and resources to feature relating to political strategy or advocacy for AI risk. Feel free to suggest changes, pitch new projects, or send your own work that you think we should feature. See our [work](link to work), [blog](link to blog), and [resource collection](link to resource collection) to get an idea of the sort of projects that would be a good fit.
