@@ -920,9 +920,9 @@
         "src": "/warning-shots/graph_xlab.png",
         "alt": "Line chart of US public awareness of existential risk rising from about 7% in 2023 to about 55% in the latest data point.",
         "source": {
-          "label": "LessWrong",
-          "url": "https://www.lesswrong.com/posts/gkxDHTLFF8zk2ZLzm/55-of-the-us-public-is-now-aware-of-ai-xrisk"
-        }
+        "label": "LessWrong",
+        "url": "https://www.lesswrong.com/posts/gkxDHTLFF8zk2ZLzm/55-of-the-us-public-is-now-aware-of-ai-xrisk"
+      }
       },
       {
         "src": "/warning-shots/graph_aipn.png",

@@ -13,7 +13,7 @@ If you want to contribute, you can:
 
 For contributions, we are seeking:
 - Additional work, blog posts, and resources to feature relating to political strategy or advocacy for AI risk. Feel free to suggest changes, pitch new projects, or send your own work that you think we should feature. See our [work](link to work), [blog](link to blog), and [resource collection](link to resource collection) to get an idea of the sort of projects that would be a good fit.
-- Help getting this project seen by people who would find it valuable, and connections with relevant organizations.
+- Help getting this project seen by people who would find it valuable, and connections with other organizations or individuals doing relevant work.
 - Funding for us to be able to work on this full-time, visit relevant events or conferences, visit/move to Washington D.C., etc.
 - Anyone else interested in this sort of work who just wants to chat with us about it!
 
