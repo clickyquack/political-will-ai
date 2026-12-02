@@ -1,1 +1,0 @@
-Included in `src/data/congress/evidence.json`: **ev-527** (Hickenlooper, 2026-09-29 press release) and **ev-506** updated (Hoeven, 2026-10-05 Fox News). See `notes/senate-ai-review.md` under each name for date verification.
