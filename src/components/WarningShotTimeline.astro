@@ -650,6 +650,50 @@ const groups = loadWarningShots();
   .kind-policy { --kind: #1f4a3e; }
   .kind-advocacy { --kind: #24556e; }
   .kind-lab { --kind: #5a3d6b; }
+
+  /* Narrow screens: the timeline takes the full width and the categories
+     panel floats over it from the right edge, starting closed. */
+  @media (max-width: 52rem) {
+    .shot-layout {
+      display: block;
+    }
+
+    .shot-categories {
+      position: fixed;
+      top: 6.5rem;
+      right: 0;
+      z-index: 5;
+      font-size: 0.9rem;
+    }
+
+    .shot-categories-panel {
+      width: min(14rem, calc(100vw - 4rem));
+      max-height: calc(100vh - 8rem);
+      overflow-y: auto;
+      box-shadow: -4px 4px 16px rgb(0 0 0 / 0.08);
+    }
+
+    .shot-links p {
+      grid-template-columns: 1fr;
+      gap: 0.15rem;
+    }
+
+    .shot-group ol {
+      padding-left: 0.9rem;
+    }
+
+    .shot-group li {
+      padding-left: 0.9rem;
+    }
+
+    .shot-group li::before {
+      left: -0.9rem;
+    }
+
+    .shot-group article {
+      padding: 0.8rem 0.85rem;
+    }
+  }
 </style>
 
 <script>
@@ -796,6 +840,13 @@ const groups = loadWarningShots();
       toggle.setAttribute("aria-label", open ? "Hide categories" : "Show categories");
       arrow.textContent = open ? "›" : "‹";
     });
+
+    if (window.matchMedia("(max-width: 52rem)").matches) {
+      panel.hidden = true;
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.setAttribute("aria-label", "Show categories");
+      arrow.textContent = "‹";
+    }
 
     checkboxes.forEach((box) => {
       box.addEventListener("change", () => {
