@@ -45,3 +45,9 @@ Governance proposals
     * Useful for thinking about how policy decisions fit into long-term future of AI development, although many of the proposals are likely too politically infeasible to aim for in practice.
   * [How Should the US Prepare for Increasingly Automated AI R&D?](https://ifp.org/preparing-for-ai-research-automation/)  
     * "Low-regret" AI policy proposals, more feasible in the near-term even despite existential risk skepticism.
+  * [An International Agreement to Prevent the Premature Creation of Artificial Superintelligence](https://techgov.intelligence.org/research/an-international-agreement-to-prevent-the-premature-creation-of-artificial-superintelligence)
+    * Org: [MIRI Technical Governance Team](https://techgov.intelligence.org/). Date: November 18, 2025
+    * Proposes an agreement to pause further advancements in AI capabilities, with  some additional detail on proposals for effectively implementing it.
+  * [The Feasibility of a Hardwired Pause of Frontier AI Training](https://hardwired-pause.ai/)
+    * Authors: Fithian, Holiday et. al. Date: October 9, 2026
+    * Asseses that an international pause on further AI development could feasibly be verified by replacing training-capable chips with inference-only chips.

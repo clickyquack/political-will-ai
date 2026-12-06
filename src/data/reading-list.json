@@ -324,5 +324,32 @@
     "date": "2026-06-26",
     "continuous": false,
     "group": "General political strategy-to-action thinking"
+  },
+  {
+    "title": "An International Agreement to Prevent the Premature Creation of Artificial Superintelligence",
+    "url": "https://techgov.intelligence.org/research/an-international-agreement-to-prevent-the-premature-creation-of-artificial-superintelligence",
+    "description": "Proposes an agreement to pause further advancements in AI capabilities, with some additional detail on proposals for effectively implementing it.",
+    "authors": [
+      {
+        "name": "MIRI Technical Governance Team",
+        "url": "https://techgov.intelligence.org/"
+      }
+    ],
+    "date": "2025-11-18",
+    "continuous": false,
+    "group": "Governance proposals"
+  },
+  {
+    "title": "The Feasibility of a Hardwired Pause of Frontier AI Training",
+    "url": "https://hardwired-pause.ai/",
+    "description": "Assesses that an international pause on further AI development could feasibly be verified by replacing training-capable chips with inference-only chips.",
+    "authors": [
+      {
+        "name": "Fithian, Holiday et al."
+      }
+    ],
+    "date": "2026-10-09",
+    "continuous": false,
+    "group": "Governance proposals"
   }
 ]
