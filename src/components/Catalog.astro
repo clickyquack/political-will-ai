@@ -39,6 +39,20 @@ function isInternalLink(url: string) {
   return url.startsWith("/");
 }
 
+// Splits a description into plain text and [label](url) links.
+const linkPattern = /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g;
+function describeParts(text: string) {
+  const parts: { text: string; url?: string }[] = [];
+  let last = 0;
+  for (const match of text.matchAll(linkPattern)) {
+    if (match.index > last) parts.push({ text: text.slice(last, match.index) });
+    parts.push({ text: match[1], url: match[2] });
+    last = match.index + match[0].length;
+  }
+  if (last < text.length) parts.push({ text: text.slice(last) });
+  return parts;
+}
+
 function dateLabel(date?: string) {
   if (!date) return "Continuously Updated";
   return formatDate(new Date(`${date}T00:00:00Z`));
@@ -138,7 +152,21 @@ function dateLabel(date?: string) {
                     <span class="visually-hidden"> (opens in a new tab)</span>
                   )}
                 </a>
-                {item.description && <p class="catalog-description">{item.description}</p>}
+                {
+                  item.description && (
+                    <p class="catalog-description">
+                      {describeParts(item.description).map((part) =>
+                        part.url ? (
+                          <a href={part.url} target="_blank" rel="noopener noreferrer">
+                            {part.text}
+                          </a>
+                        ) : (
+                          part.text
+                        ),
+                      )}
+                    </p>
+                  )
+                }
               </td>
               {showAuthors && (
                 <td>

@@ -351,5 +351,42 @@
     "date": "2026-10-09",
     "continuous": false,
     "group": "Governance proposals"
+  },
+  {
+    "title": "We've saved the world before: what the ozone hole teaches us about AI",
+    "url": "https://www.lesswrong.com/posts/zxXPEtSSSEdwpjopb/we-ve-saved-the-world-before-what-the-ozone-hole-teaches-us",
+    "description": "Covers how the Montreal Protocol, a global agreement to ban CFCs due to them damaging the ozone layer, succeeded. Particularly relevant as it was politically difficult for many of the same reasons that an AI pause would be.",
+    "authors": [
+      {
+        "name": "leogao",
+        "url": "https://www.lesswrong.com/posts/zxXPEtSSSEdwpjopb/we-ve-saved-the-world-before-what-the-ozone-hole-teaches-us"
+      }
+    ],
+    "date": "2026-09-20",
+    "continuous": false,
+    "group": "Relevant lessons from other political issues"
+  },
+  {
+    "title": "The Milton Friedman Model of Policy Change",
+    "url": "https://www.lesswrong.com/posts/vHsjEgL44d6awb5v3/the-milton-friedman-model-of-policy-change",
+    "description": "Touches on several historical examples to make the point that policy change is primarily driven by advocates exploiting a crisis.",
+    "authors": [
+      {
+        "name": "JohnOfCharleston",
+        "url": "https://www.lesswrong.com/users/johnofcharleston"
+      }
+    ],
+    "date": "2025-03-03",
+    "continuous": false,
+    "group": "Relevant lessons from other political issues"
+  },
+  {
+    "title": "The Most Important Movement You Haven’t Heard Of",
+    "url": "https://www.obsolete.pub/p/nuclear-freeze-movement-ai",
+    "description": "Covers the success of the Nuclear Freeze movement, which was initially seen as infeasible to succeed and primarily driven by a well-crafted grassroots campaign. Note that [Irreplaceable's Freeze AI Now!](https://irreplaceable.org/freeze-ai) campaign is modeled after this strategy.",
+    "authors": [{ "name": "Garrison Lovely", "url": "https://www.obsolete.pub/?utm_campaign=profile_chips" }],
+    "date": "2026-12-11",
+    "continuous": false,
+    "group": "Relevant lessons from other political issues"
   }
 ]

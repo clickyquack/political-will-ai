@@ -16,6 +16,8 @@ Working with/talking to policymakers:
   * [What We Learned from Briefing 140+ Lawmakers on the Threat from AI](https://www.lesswrong.com/posts/A7BtBD9BAfK2kKSEr/what-we-learned-from-briefing-140-lawmakers-on-the-threat)
   * [Speaking to Congressional staffers about AI risk](https://www.lesswrong.com/posts/2sLwt2cSAag74nsdN/speaking-to-congressional-staffers-about-ai-risk)
     * Campaign for promoting international AI governance. The FAQ is useful for info on progress that's been made thus far and what still needs to happen.
+  * [Tie Them to the Mast](https://substack.micahlasher.com/p/tie-them-to-the-mast)
+    * Makes the case for advocacy targeting state Attorneys General, as it can prompt faster change than relying on Congress and the White House. Also touches on historical precedents in which this strategy was proven.
 Grassroots
   * [Writing Your Representatives: A Cost-Effective and Neglected Intervention](https://forum.effectivealtruism.org/posts/PvJL4Rnz2Dq9J2omd/writing-your-representatives-a-worthwhile-and-neglected)
   * [Do Protests Work? A Critical Review](https://mdickens.me/2025/04/18/protest_outcomes_critical_review/)
@@ -42,7 +44,7 @@ Comms
     * Many harms from AI have varying degrees of salience among the public and degree to which they are helpful for policy solutions that mitigate existential risk; this paper suggests autonomous warfare strikes the best balance and explores several others.
 Governance proposals
   * [AI 2040](https://ai-2040.com/)  
-    * Useful for thinking about how policy decisions fit into long-term future of AI development, although many of the proposals are likely too politically infeasible to aim for in practice.
+    * Useful for thinking about how policy decisions fit into long-term future of AI development, although many of the specific proposals may be too politically infeasible or outright bad to aim for in practice.
   * [How Should the US Prepare for Increasingly Automated AI R&D?](https://ifp.org/preparing-for-ai-research-automation/)  
     * "Low-regret" AI policy proposals, more feasible in the near-term even despite existential risk skepticism.
   * [An International Agreement to Prevent the Premature Creation of Artificial Superintelligence](https://techgov.intelligence.org/research/an-international-agreement-to-prevent-the-premature-creation-of-artificial-superintelligence)
@@ -51,3 +53,13 @@ Governance proposals
   * [The Feasibility of a Hardwired Pause of Frontier AI Training](https://hardwired-pause.ai/)
     * Authors: Fithian, Holiday et. al. Date: October 9, 2026
     * Asseses that an international pause on further AI development could feasibly be verified by replacing training-capable chips with inference-only chips.
+Relevant lessons from other political issues
+  * [We've saved the world before: what the ozone hole teaches us about AI](https://www.lesswrong.com/posts/zxXPEtSSSEdwpjopb/we-ve-saved-the-world-before-what-the-ozone-hole-teaches-us)
+    * Author: [leogao](https://www.lesswrong.com/posts/zxXPEtSSSEdwpjopb/we-ve-saved-the-world-before-what-the-ozone-hole-teaches-us). Date: September 20, 2026
+    * Covers how the Montreal Protocol, a global agreement to ban CFCs due to them damaging the ozone layer, succeeded. Particularly relevant as it politically difficult for many of the same reasons that an AI pause would be.
+  * [The Milton Friedman Model of Policy Change](https://www.lesswrong.com/posts/vHsjEgL44d6awb5v3/the-milton-friedman-model-of-policy-change)
+    * Author [JohnOfCharleston](https://www.lesswrong.com/users/johnofcharleston). Date: March 3, 2025
+    * Touches on several historical examples to make the point that policy change is primarily driven by advocates exploiting a crisis.
+  * [The Most Important Movement You Haven’t Heard Of](https://www.obsolete.pub/p/nuclear-freeze-movement-ai)
+    * Author: [Garrison Lovely](https://www.obsolete.pub/?utm_campaign=profile_chips). Date: December 11, 2026
+    * Covers the success of the Nuclear Freeze movement, which was initially seen as infeasible to succeed and primarily driven by a well-crafted grassroots campaign. Note that [Irreplaceable's *Freeze AI Now!*](https://irreplaceable.org/freeze-ai) campaign is modeled after this strategy.
