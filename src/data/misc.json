@@ -1,5 +1,19 @@
 [
   {
+    "title": "AI safety grassroots work needs funding and volunteers",
+    "url": "https://forum.effectivealtruism.org/posts/d8daeGivrxrvqzJQa/ai-safety-grassroots-work-needs-funding-and-volunteers",
+    "description": "Annotated list of AI safety grassroots orgs, collaboratively written with employees from the orgs themselves.",
+    "authors": [
+      {
+        "name": "Vael Gates",
+        "url": "https://forum.effectivealtruism.org/users/vael-gates"
+      }
+    ],
+    "date": "2026-11-25",
+    "priority": true,
+    "continuous": false
+  },
+  {
     "title": "AI Campaign Finance Tracker",
     "url": "https://elections.transformernews.ai/",
     "description": "Tracks AI-focused super PAC donations and spending targeting U.S. political campaigns.",
