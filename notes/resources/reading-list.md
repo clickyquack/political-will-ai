@@ -80,7 +80,7 @@ Governance proposals
 Relevant lessons from other political issues
   * [We've saved the world before: what the ozone hole teaches us about AI](https://www.lesswrong.com/posts/zxXPEtSSSEdwpjopb/we-ve-saved-the-world-before-what-the-ozone-hole-teaches-us)
     * Author(s): [leogao](https://www.lesswrong.com/posts/zxXPEtSSSEdwpjopb/we-ve-saved-the-world-before-what-the-ozone-hole-teaches-us).  Date: September 20, 2026
-    * Covers how the Montreal Protocol, a global agreement to ban CFCs due to them damaging the ozone layer, succeeded. Particularly relevant as it politically difficult for many of the same reasons that an AI pause would be.
+    * Covers how the Montreal Protocol, a global agreement to ban CFCs due to them damaging the ozone layer, succeeded. Particularly relevant as it was politically difficult for many of the same reasons that an AI pause would be.
   * [The Milton Friedman Model of Policy Change](https://www.lesswrong.com/posts/vHsjEgL44d6awb5v3/the-milton-friedman-model-of-policy-change)
     * Author(s): [JohnOfCharleston](https://www.lesswrong.com/users/johnofcharleston).  Date: March 3, 2025
     * Touches on several historical examples to make the point that policy change is primarily driven by advocates exploiting a crisis.
