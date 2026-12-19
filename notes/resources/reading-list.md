@@ -25,7 +25,7 @@ Working with/talking to policymakers:
     * Author(s): Akash Wasil, hath.  Date: December 4, 2023
     * Campaign for promoting international AI governance. The FAQ is useful for info on progress that's been made thus far and what still needs to happen.
   * [Tie Them to the Mast](https://substack.micahlasher.com/p/tie-them-to-the-mast)
-    * Author(s): Unknown.  Date: Unknown
+    * Author(s): Micah Lasher.  Date: October 5, 2026.
     * Makes the case for advocacy targeting state Attorneys General, as it can prompt faster change than relying on Congress and the White House. Also touches on historical precedents in which this strategy was proven.
 Grassroots
   * [Writing Your Representatives: A Cost-Effective and Neglected Intervention](https://forum.effectivealtruism.org/posts/PvJL4Rnz2Dq9J2omd/writing-your-representatives-a-worthwhile-and-neglected)

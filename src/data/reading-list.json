@@ -384,9 +384,27 @@
     "title": "The Most Important Movement You Haven’t Heard Of",
     "url": "https://www.obsolete.pub/p/nuclear-freeze-movement-ai",
     "description": "Covers the success of the Nuclear Freeze movement, which was initially seen as infeasible to succeed and primarily driven by a well-crafted grassroots campaign. Note that [Irreplaceable's Freeze AI Now!](https://irreplaceable.org/freeze-ai) campaign is modeled after this strategy.",
-    "authors": [{ "name": "Garrison Lovely", "url": "https://www.obsolete.pub/?utm_campaign=profile_chips" }],
+    "authors": [
+      {
+        "name": "Garrison Lovely",
+        "url": "https://www.obsolete.pub/?utm_campaign=profile_chips"
+      }
+    ],
     "date": "2026-12-11",
     "continuous": false,
     "group": "Relevant lessons from other political issues"
+  },
+  {
+    "title": "Tie Them to the Mast",
+    "url": "https://substack.micahlasher.com/p/tie-them-to-the-mast",
+    "description": "Makes the case for advocacy targeting state Attorneys General, as it can prompt faster change than relying on Congress and the White House. Also touches on historical precedents in which this strategy was proven.",
+    "authors": [
+      {
+        "name": "Micah Lasher"
+      }
+    ],
+    "date": "2026-10-05",
+    "continuous": false,
+    "group": "Working with/talking to policymakers"
   }
 ]
